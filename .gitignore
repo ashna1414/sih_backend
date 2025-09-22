@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# SQLite database
+db.sqlite3
+
+# Logs
+*.log
+
+# VSCode/IDE files
+.vscode/
+.DS_Store
